@@ -1,0 +1,7 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="101" tvg-name="Canal Demo 1" group-title="DEMO", Canal Demo 1
+https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_ts/master.m3u8
+#EXTINF:-1 tvg-id="102" tvg-name="Canal Demo 2" group-title="DEMO", Canal Demo 2
+https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_ts/master.m3u8
+#EXTINF:-1 tvg-id="103" tvg-name="Canal Demo 3" group-title="DEMO", Canal Demo 3
+https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_ts/master.m3u8
